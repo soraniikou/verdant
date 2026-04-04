@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 
 const EMOTIONS = [
-  { id: "love", label: "love", opposite: "hate", color: [200, 168, 130] },
+  { id: "love", label: "love", opposite: "hate", color: [255, 115, 168] },
   { id: "hope", label: "hope", opposite: "despair", color: [143, 184, 154] },
   { id: "longing", label: "longing", opposite: "letting go", color: [122, 158, 142] },
 ];
@@ -49,7 +49,7 @@ function getEmotionPalette(emotionId, ratio) {
     }
     if (warmPct > 60) {
       const t = blendT(warmPct);
-      const pink = [255, 210, 220];
+      const pink = [255, 115, 168];
       warmRgb = lerpRgb(base, pink, t);
     }
   } else if (emotionId === "hope") {
